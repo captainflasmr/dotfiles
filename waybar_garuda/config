@@ -114,6 +114,9 @@
         "on-click": "footclient -T waybar_btop -e btop"
     },
     "temperature": {
+        "hwmon-by-name": "coretemp",
+        "input-filename": "temp1_input",
+        "interval": 5,
         "critical-threshold": 80,
         "format-critical": " {temperatureC}°C",
         "format": " {temperatureC}°C",
