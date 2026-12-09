@@ -6,34 +6,6 @@
     "experimental": {
         "subagent_depth": 1
     },
-    "plugins": [
-        {
-            "package": "/home/jdyer/.config/opencode/plugins/jev",
-            "options": {
-                "apiKeyEnv": "TYPESAFE_API_KEY",
-                "model": "jev-latest",
-                "debug": false,
-                "guard": {
-                    "enabled": true,
-                    "actions": ["edit", "shell"],
-                    "denyConfidence": 0.6,
-                    "destructiveNoul": 0.5,
-                    "lowConfidence": 0.5,
-                    "autoApprove": false,
-                    "timeoutMs": 10000,
-                    "contextMessages": 6,
-                    "maxStateChars": 8000
-                },
-                "tool": { "enabled": true },
-                "routing": {
-                    "enabled": false,
-                    "trivialAgent": "build",
-                    "defaultAgent": "orchestrator",
-                    "minConfidence": 0.7
-                }
-            }
-        }
-    ],
     "agents": {
         "orchestrator": {
             "description": "Lead planner (GLM-5.3). Researches with `explore`, produces a file-level plan, then IMMEDIATELY auto-delegates implementation to the `build` subagent. Reviews results and delegates corrective tasks as needed.",

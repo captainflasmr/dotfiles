@@ -5,3 +5,8 @@
  * git history. To restore it:
  *     cd ~/.config && git checkout -- gtk-3.0/gtk.css
  */
+
+/* Sway session: disable tooltips */
+tooltip {
+    opacity: 0;
+}

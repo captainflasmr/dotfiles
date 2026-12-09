@@ -1,0 +1,53 @@
+#!/bin/sh
+# Apply the cursor theme and size chosen in GTK settings to the running Sway
+# session (Sway also uses it for XWayland), and persist the values for
+# future logins. Called from Sway at startup/reload and by nwg-look-sync.
+set -eu
+
+config="${XDG_CONFIG_HOME:-$HOME/.config}/gtk-3.0/settings.ini"
+
+ini_value() {
+    [ -r "$config" ] || return 0
+    sed -n "s/^$1=//p" "$config" | head -n 1
+}
+
+theme=$(ini_value gtk-cursor-theme-name)
+size=$(ini_value gtk-cursor-theme-size)
+
+if [ -z "$theme" ] && command -v gsettings >/dev/null 2>&1; then
+    theme=$(gsettings get org.gnome.desktop.interface cursor-theme 2>/dev/null | tr -d "'" || true)
+fi
+if [ -z "$size" ] && command -v gsettings >/dev/null 2>&1; then
+    size=$(gsettings get org.gnome.desktop.interface cursor-size 2>/dev/null || true)
+fi
+
+case "$size" in
+    ''|*[!0-9]*) size=24 ;;
+esac
+
+if [ -z "$theme" ]; then
+    echo "cursor-theme: no cursor theme configured" >&2
+    exit 1
+fi
+
+found=0
+for dir in "${XDG_DATA_HOME:-$HOME/.local/share}/icons" "$HOME/.icons" /usr/share/icons /usr/local/share/icons; do
+    if [ -d "$dir/$theme/cursors" ]; then
+        found=1
+        break
+    fi
+done
+if [ "$found" -eq 0 ]; then
+    echo "cursor-theme: '$theme' has no cursors/ directory; not applying" >&2
+    exit 1
+fi
+
+# '*' applies to every seat; seat0's theme is also used by XWayland.
+if [ -n "${SWAYSOCK:-}" ] && command -v swaymsg >/dev/null 2>&1; then
+    swaymsg "seat * xcursor_theme $theme $size" >/dev/null 2>&1 || true
+fi
+
+# Remember the choice for future sessions (systemd user environment).
+env_dir="${XDG_CONFIG_HOME:-$HOME/.config}/environment.d"
+mkdir -p "$env_dir"
+printf 'XCURSOR_THEME=%s\nXCURSOR_SIZE=%s\n' "$theme" "$size" > "$env_dir/60-xcursor.conf"

@@ -68,6 +68,7 @@ Below is a categorized list of the dotfiles and configurations included in this 
 ** Notifications and Themes
 - =dunst/dunstrc= - Dunst notification daemon settings.
 - =gtk-3.0/*= - GTK3 theme and settings (bookmarks, CSS, etc.).
+- =sway/scripts/cursor-theme= & =nwg-look-sync= - Apply the GTK cursor theme to Sway/XWayland.
 
 ** Other Utilities
 - =keepassxc/keepassxc.ini= - KeepassXC password manager settings.

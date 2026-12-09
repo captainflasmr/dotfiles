@@ -1,5 +1,7 @@
 # Apply gtk theming
 exec_always ~/.config/sway/scripts/import-gsettings
+# Keep sway's and XWayland's cursor in sync with the GTK cursor setting
+exec_always --no-startup-id ~/.config/sway/scripts/cursor-theme
 
 # Set inner/outer gaps (outer 0 so waybar sits flush with windows)
 gaps inner 10

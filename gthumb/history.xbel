@@ -3,141 +3,151 @@
       xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
       xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
 >
-  <bookmark href="file:///home/jdyer/Downloads/Projects/AdventCalendar/advent-calendar--2026-bluey__kate" added="2026-11-07T14:46:44.443507Z" modified="2026-11-07T14:46:44.443513Z" visited="2026-11-07T14:46:44.443508Z">
+  <bookmark href="file:///home/jdyer/DCIM/Screenshots" added="2026-12-07T13:25:24.699048Z" modified="2026-12-07T13:25:24.699058Z" visited="2026-12-07T13:25:24.699049Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443511Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699056Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads" added="2026-11-07T14:46:44.443514Z" modified="2026-11-07T14:46:44.443515Z" visited="2026-11-07T14:46:44.443514Z">
+  <bookmark href="file:///home/jdyer/nas/Documents/Pension" added="2026-12-07T13:25:24.699061Z" modified="2026-12-07T13:25:24.699065Z" visited="2026-12-07T13:25:24.699061Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443514Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699063Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/.emacs.d/offline-packages/local-packages/emeld/demos" added="2026-11-07T14:46:44.443517Z" modified="2026-11-07T14:46:44.443520Z" visited="2026-11-07T14:46:44.443517Z">
+  <bookmark href="file:///home/jdyer/Pictures" added="2026-12-07T13:25:24.699068Z" modified="2026-12-07T13:25:24.699073Z" visited="2026-12-07T13:25:24.699068Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443517Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699071Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Videos" added="2026-11-07T14:46:44.443521Z" modified="2026-11-07T14:46:44.443522Z" visited="2026-11-07T14:46:44.443521Z">
+  <bookmark href="file:///home/jdyer/Videos" added="2026-12-07T13:25:24.699075Z" modified="2026-12-07T13:25:24.699079Z" visited="2026-12-07T13:25:24.699075Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443521Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699077Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/DCIM/Camera" added="2026-11-07T14:46:44.443523Z" modified="2026-11-07T14:46:44.443528Z" visited="2026-11-07T14:46:44.443523Z">
+  <bookmark href="file:///home/jdyer/source/repos/selected-window-accent-mode/demos" added="2026-12-07T13:25:24.699082Z" modified="2026-12-07T13:25:24.699089Z" visited="2026-12-07T13:25:24.699083Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443524Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699084Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/kate-print" added="2026-11-07T14:46:44.443529Z" modified="2026-11-07T14:46:44.443530Z" visited="2026-11-07T14:46:44.443529Z">
+  <bookmark href="file:///home/jdyer/Downloads/Projects/AdventCalendar/advent-calendar--2026-bluey__kate" added="2026-12-07T13:25:24.699092Z" modified="2026-12-07T13:25:24.699096Z" visited="2026-12-07T13:25:24.699092Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443530Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699095Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/tmp" added="2026-11-07T14:46:44.443531Z" modified="2026-11-07T14:46:44.443537Z" visited="2026-11-07T14:46:44.443531Z">
+  <bookmark href="file:///home/jdyer/Downloads" added="2026-12-07T13:25:24.699099Z" modified="2026-12-07T13:25:24.699102Z" visited="2026-12-07T13:25:24.699099Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443533Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699100Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/Projects/AdventCalendar/advent-calendar--2026-fathers__work" added="2026-11-07T14:46:44.443541Z" modified="2026-11-07T14:46:44.443542Z" visited="2026-11-07T14:46:44.443541Z">
+  <bookmark href="file:///home/jdyer/.emacs.d/offline-packages/local-packages/emeld/demos" added="2026-12-07T13:25:24.699109Z" modified="2026-12-07T13:25:24.699112Z" visited="2026-12-07T13:25:24.699109Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443542Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699110Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/Projects/AdventCalendar/advent-calendar--work-baby" added="2026-11-07T14:46:44.443543Z" modified="2026-11-07T14:46:44.443545Z" visited="2026-11-07T14:46:44.443543Z">
+  <bookmark href="file:///home/jdyer/DCIM/Camera" added="2026-12-07T13:25:24.699114Z" modified="2026-12-07T13:25:24.699122Z" visited="2026-12-07T13:25:24.699114Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443544Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699119Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/Scaled7632/got" added="2026-11-07T14:46:44.443545Z" modified="2026-11-07T14:46:44.443549Z" visited="2026-11-07T14:46:44.443546Z">
+  <bookmark href="file:///home/jdyer/Downloads/kate-print" added="2026-12-07T13:25:24.699133Z" modified="2026-12-07T13:25:24.699146Z" visited="2026-12-07T13:25:24.699140Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443547Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699142Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/Scaled7632/animals" added="2026-11-07T14:46:44.443550Z" modified="2026-11-07T14:46:44.443551Z" visited="2026-11-07T14:46:44.443550Z">
+  <bookmark href="file:///home/jdyer/Downloads/tmp" added="2026-12-07T13:25:24.699149Z" modified="2026-12-07T13:25:24.699153Z" visited="2026-12-07T13:25:24.699149Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443550Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699151Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/Scaled7632/monsters" added="2026-11-07T14:46:44.443551Z" modified="2026-11-07T14:46:44.443553Z" visited="2026-11-07T14:46:44.443552Z">
+  <bookmark href="file:///home/jdyer/Downloads/Projects/AdventCalendar/advent-calendar--2026-fathers__work" added="2026-12-07T13:25:24.699159Z" modified="2026-12-07T13:25:24.699169Z" visited="2026-12-07T13:25:24.699160Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443552Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699164Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/Gallery/superhero" added="2026-11-07T14:46:44.443554Z" modified="2026-11-07T14:46:44.443571Z" visited="2026-11-07T14:46:44.443554Z">
+  <bookmark href="file:///home/jdyer/Downloads/Projects/AdventCalendar/advent-calendar--work-baby" added="2026-12-07T13:25:24.699175Z" modified="2026-12-07T13:25:24.699185Z" visited="2026-12-07T13:25:24.699176Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443570Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699180Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/jdyer/Downloads/Gallery/stilllife" added="2026-11-07T14:46:44.443572Z" modified="2026-11-07T14:46:44.443575Z" visited="2026-11-07T14:46:44.443572Z">
+  <bookmark href="file:///home/jdyer/Downloads/Scaled7632/got" added="2026-12-07T13:25:24.699188Z" modified="2026-12-07T13:25:24.699196Z" visited="2026-12-07T13:25:24.699189Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-07T14:46:44.443574Z" count="1"/>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699193Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/jdyer/Downloads/Scaled7632/animals" added="2026-12-07T13:25:24.699199Z" modified="2026-12-07T13:25:24.699205Z" visited="2026-12-07T13:25:24.699199Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-12-07T13:25:24.699202Z" count="1"/>
         </bookmark:applications>
         <bookmark:private/>
       </metadata>

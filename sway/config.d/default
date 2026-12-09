@@ -30,7 +30,7 @@ exec swayidle -w \
 bindsym Mod4+f1 exec ~/.config/sway/scripts/lockman.sh
 
 # Open GTK settings (theme, icons, cursors, fonts)
-bindsym Mod4+f2 exec nwg-look
+bindsym Mod4+f2 exec ~/.config/sway/scripts/nwg-look-sync
 
 # Switch GTK + Sway borders + Waybar together
 bindsym Mod4+f3 exec ~/.config/sway/scripts/theme-switch

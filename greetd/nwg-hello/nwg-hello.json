@@ -30,7 +30,6 @@
     "XDG_CURRENT_DESKTOP=sway",
     "XDG_SESSION_DESKTOP=sway",
     "QT_QPA_PLATFORM=wayland",
-    "QT_QPA_PLATFORMTHEME=gtk3",
-    "QT_STYLE_OVERRIDE=kvantum"
+    "QT_QPA_PLATFORMTHEME=gtk3"
   ]
 }

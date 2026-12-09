@@ -11,7 +11,6 @@
 !digikam_systemrc
 !dunst/
 !environment.d/
-!environment.d/gh.conf
 !systemd/
 !systemd/user/
 !systemd/user/ssh-add-key.service
@@ -75,7 +74,9 @@ qBittorrent/lockfile
 !WAYBAR
 !waybar_custom/
 !waybar_garuda/
+!waybar_garuda/tooltips-off.json
 !waybar_jdyer/
+!waybar_jdyer/tooltips-off.json
 !wofi
 !xremap/
 !jasspa/

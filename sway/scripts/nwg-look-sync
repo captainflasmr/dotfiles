@@ -1,0 +1,10 @@
+#!/bin/sh
+# Open the GTK settings editor, then push the chosen cursor theme into the
+# running Sway session (nwg-look writes GTK settings.ini/gsettings itself).
+set -u
+
+if command -v nwg-look >/dev/null 2>&1; then
+    nwg-look "$@"
+fi
+
+exec "$(dirname "$0")/cursor-theme"
