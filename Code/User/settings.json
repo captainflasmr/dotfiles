@@ -37,5 +37,5 @@
     "zenMode.hideLineNumbers": false,
     "git.openRepositoryInParentFolders": "never",
     "diffEditor.renderSideBySide": false,
-    "workbench.colorTheme": "Visual Studio Dark"
+    "workbench.colorTheme": "Dark Modern"
 }

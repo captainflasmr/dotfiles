@@ -1,5 +1,10 @@
 // Place your key bindings in this file to override the defaults
 [
+    // Save file — match Emacs C-t (global-set-key (kbd "C-t") #'save-buffer)
+    {
+        "key": "ctrl+t",
+        "command": "workbench.action.files.save"
+    },
     {
         "key": "alt+shift+/",
         "command": "editor.action.goToReferences",
